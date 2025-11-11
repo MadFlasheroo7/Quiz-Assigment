@@ -176,7 +176,8 @@ fun RootQuizScreen(
                 blink = blink
             )
             HorizontalPager(
-                state = pagerState
+                state = pagerState,
+                userScrollEnabled = false
             ) {
                 val currentQuestion = model.questions.questions[it]
                 QuizContent(currentQuestion = currentQuestion, onAction = onAction, pageIndex = it)
